@@ -9,7 +9,9 @@ Completed box being shipped out [130]
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
 ...\kern -72.26999
 ...\hbox(0.0+0.0)x0.0
+....\pdfrunninglinkoff
 ....\glue 0.0 plus 1.0fil minus 1.0fil
+....\pdfrunninglinkon
 ...\glue 0.0 plus 1.0fil minus 1.0fil
 .\vbox(0.0+0.0)x0.0, glue set - 14.99626fil
 ..\kern 0.0
@@ -42,14 +44,17 @@ Completed box being shipped out [130]
 ....\write-{}
 ....\glue(\topskip) 0.06242
 ....\hbox(9.93758+2.7993)x345.0, glue set 248.22633fil
+.....\write1{\new@label@record{heading*.0}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
 .....\hbox(0.0+0.0)x0.0
-......\penalty 10000
+......\glue 0.0 plus 1.0fil minus 1.0fil
 ......\hbox(0.0+0.0)x0.0
-.......\hbox(0.0+0.0)x0.0, shifted -18.0
-........\pdfdest name{section*.1} xyz
-........\penalty 10000
-......\kern 0.0
-......\glue 0.0
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0, shifted -18.0
+.........\pdfdest name{section*.1} xyz
+.........\penalty 10000
+.......\kern 0.0
 .....\T1/cmr/bx/n/14.4 S
 .....\T1/cmr/bx/n/14.4 u
 .....\T1/cmr/bx/n/14.4 b

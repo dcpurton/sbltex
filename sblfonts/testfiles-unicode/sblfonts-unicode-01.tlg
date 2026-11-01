@@ -307,9 +307,9 @@ Completed box being shipped out [1]
 ....\TU/DavidCLM(0)/m/n/10 י
 ....\TU/DavidCLM(0)/m/n/10 ם
 ....\TU/DavidCLM(0)/m/n/10 ׃
-....\penalty 10000
 ....\enddir TRT
 ....\enddir TLT
+....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\penalty -51
