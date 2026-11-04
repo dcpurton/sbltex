@@ -1,0 +1,286 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+Completed box being shipped out [1]
+\vbox(633.0+0.0)x407.0
+.\glue 16.0
+.\vbox(617.0+0.0)x345.0, shifted 62.0
+..\vbox(12.0+0.0)x345.0, glue set 12.0fil
+...\glue 0.0 plus 1.0fil
+...\hbox(0.0+0.0)x345.0
+....\hbox(0.0+0.0)x345.0
+..\glue 25.0
+..\glue(\lineskip) 0.0
+..\vbox(550.0+0.0)x345.0, glue set 539.94232fil
+...\write-{}
+...\glue(\topskip) 3.05556
+...\hbox(6.94444+1.94444)x345.0, glue set 55.61087fil
+....\hbox(0.0+0.0)x0.0
+....\OT1/cmr/m/n/10 F
+....\OT1/cmr/m/n/10 i
+....\OT1/cmr/m/n/10 l
+....\OT1/cmr/m/n/10 l
+....\OT1/cmr/m/n/10 e
+....\OT1/cmr/m/n/10 r
+....\glue 3.33333 plus 1.66666 minus 1.11111
+....\OT1/cmr/m/n/10 t
+....\OT1/cmr/m/n/10 e
+....\OT1/cmr/m/n/10 x
+....\OT1/cmr/m/n/10 t
+....\OT1/cmr/m/n/10 .
+....\glue 4.44444 plus 4.99997 minus 0.37036
+....\OT1/cmr/m/n/10 1
+....\penalty 10000
+....\glue 3.33333 plus 1.66666 minus 1.11111
+....\OT1/cmr/m/n/10 P
+....\kern-0.27779
+....\OT1/cmr/m/n/10 e
+....\OT1/cmr/m/n/10 t
+....\glue 3.33333 plus 1.66666 minus 1.11111
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 :
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 4
+....\OT1/cmr/m/n/10 { (ligature --)
+....\discretionary
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 9
+....\OT1/cmr/m/n/10 ;
+....\glue 3.33333 plus 2.49998 minus 0.74074
+....\OT1/cmr/m/n/10 2
+....\OT1/cmr/m/n/10 :
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 { (ligature --)
+....\discretionary
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 2
+....\write3{\indexentry{30@New Testament!21\relax @\protect \BRbooktitlestyle {\BRbooknumberstyle {1}Peter}!001:014-019002:011-012@\protect \BRchapterstyle {1}\protect \BRchvsep \protect \BRversestyle {14}\protect \BRvrsep \protect \BRversestyle {19}\protect \BRchsep \protect \BRchapterstyle {2}\protect \BRchvsep \protect \BRversestyle {11}\protect \BRvrsep \protect \BRversestyle {12}|textrm}{\thepage }}
+....\OT1/cmr/m/n/10 ;
+....\glue 3.33333 plus 2.49998 minus 0.74074
+....\OT1/cmr/m/n/10 2
+....\penalty 10000
+....\glue 3.33333 plus 1.66666 minus 1.11111
+....\OT1/cmr/m/n/10 P
+....\kern-0.27779
+....\OT1/cmr/m/n/10 e
+....\OT1/cmr/m/n/10 t
+....\glue 3.33333 plus 1.66666 minus 1.11111
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 :
+....\OT1/cmr/m/n/10 5
+....\OT1/cmr/m/n/10 ;
+....\glue 3.33333 plus 2.49998 minus 0.74074
+....\OT1/cmr/m/n/10 3
+....\OT1/cmr/m/n/10 :
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 { (ligature --)
+....\discretionary
+....\OT1/cmr/m/n/10 1
+....\OT1/cmr/m/n/10 3
+....\write3{\indexentry{30@New Testament!22\relax @\protect \BRbooktitlestyle {\BRbooknumberstyle {2}Peter}!001:005003:011-013@\protect \BRchapterstyle {1}\protect \BRchvsep \protect \BRversestyle {5}\protect \BRchsep \protect \BRchapterstyle {3}\protect \BRchvsep \protect \BRversestyle {11}\protect \BRvrsep \protect \BRversestyle {13}|textrm}{\thepage }}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\glue -1.94444
+...\glue 0.0 plus 1.0fil
+...\glue 0.0
+...\glue 0.0 plus 0.0001fil
+..\glue(\baselineskip) 30.0
+..\hbox(0.0+0.0)x345.0
+...\hbox(0.0+0.0)x345.0
+runsystem(makeindex bibleref-sbl-16.idx)...executed safely (allowed).
+(bibleref-sbl-16.ind)
+Completed box being shipped out [2]
+\vbox(633.0+0.0)x407.0
+.\glue 16.0
+.\vbox(617.0+0.0)x345.0, shifted 62.0
+..\vbox(12.0+0.0)x345.0, glue set 12.0fil
+...\glue 0.0 plus 1.0fil
+...\hbox(0.0+0.0)x345.0
+....\hbox(0.0+0.0)x345.0
+..\glue 25.0
+..\glue(\lineskip) 0.0
+..\vbox(550.0+0.0)x345.0, glue set 479.94873fil
+...\write-{}
+...\glue(\topskip) 0.00002
+...\hbox(9.99998+0.0)x345.0, glue set 152.51253fil
+....\hbox(0.0+0.0)x0.0
+.....\glue 0.0
+....\OT1/cmr/bx/n/14.4 I
+....\OT1/cmr/bx/n/14.4 n
+....\OT1/cmr/bx/n/14.4 d
+....\OT1/cmr/bx/n/14.4 e
+....\OT1/cmr/bx/n/14.4 x
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 9.90276 plus 0.86108
+...\glue -9.90276 plus -0.86108
+...\penalty 0
+...\glue 9.90276 plus 0.86108
+...\glue -9.90276 plus -0.86108
+...\glue 12.0 plus 4.0 minus 3.0
+...\kern 2.0
+...\hbox(34.0+1.94444)x345.0, glue set 17.5fil
+....\vbox(34.0+1.94444)x155.0
+.....\glue 0.0 plus -2.0
+.....\glue(\splittopskip) 3.16669 plus 2.0
+.....\hbox(6.83331+0.0)x155.0, glue set 43.44441fil
+......\hbox(0.0+0.0)x0.0
+......\OT1/cmr/m/n/10 N
+......\OT1/cmr/m/n/10 e
+......\OT1/cmr/m/n/10 w
+......\glue 3.33333 plus 1.66666 minus 1.11111
+......\OT1/cmr/m/n/10 T
+......\kern-0.83334
+......\OT1/cmr/m/n/10 e
+......\OT1/cmr/m/n/10 s
+......\discretionary
+.......\OT1/cmr/m/n/10 -
+......\OT1/cmr/m/n/10 t
+......\OT1/cmr/m/n/10 a
+......\discretionary
+.......\OT1/cmr/m/n/10 -
+......\OT1/cmr/m/n/10 m
+......\OT1/cmr/m/n/10 e
+......\OT1/cmr/m/n/10 n
+......\kern-0.27779
+......\OT1/cmr/m/n/10 t
+......\penalty 10000
+......\glue(\parfillskip) 0.0 plus 1.0fil
+......\glue(\rightskip) 0.0 plus 1.0fil
+.....\glue(\parskip) 0.0 plus 0.3
+.....\glue(\parskip) 0.0
+.....\glue(\baselineskip) 5.16669
+.....\hbox(6.83331+0.0)x155.0, glue set 51.72221fil
+......\hbox(0.0+0.0)x0.0
+......\rule(*+*)x0.0
+......\penalty 10000
+......\glue 20.0
+......\glue 0.0
+......\OT1/cmr/m/n/10 1
+......\penalty 10000
+......\glue 3.33333 plus 1.66666 minus 1.11111
+......\OT1/cmr/m/n/10 P
+......\kern-0.27779
+......\OT1/cmr/m/n/10 e
+......\discretionary
+.......\OT1/cmr/m/n/10 -
+......\OT1/cmr/m/n/10 t
+......\OT1/cmr/m/n/10 e
+......\OT1/cmr/m/n/10 r
+......\penalty 10000
+......\glue(\parfillskip) 0.0 plus 1.0fil
+......\glue(\rightskip) 0.0 plus 1.0fil
+.....\glue(\parskip) 0.0 plus 0.3
+.....\glue(\parskip) 0.0
+.....\glue(\baselineskip) 5.55556
+.....\hbox(6.44444+1.94444)x155.0, glue set 21.11101fil
+......\hbox(0.0+0.0)x0.0
+......\rule(*+*)x0.0
+......\penalty 10000
+......\glue 30.0
+......\glue 0.0
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 :
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 4
+......\OT1/cmr/m/n/10 { (ligature --)
+......\discretionary
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 9
+......\OT1/cmr/m/n/10 ;
+......\glue 3.33333 plus 2.49998 minus 0.74074
+......\OT1/cmr/m/n/10 2
+......\OT1/cmr/m/n/10 :
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 { (ligature --)
+......\discretionary
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 2
+......\OT1/cmr/m/n/10 ,
+......\kern 0.0
+......\glue 3.33333 plus 2.08331 minus 0.88889
+......\OT1/cmr/m/n/10 1
+......\kern 0.0
+......\penalty 10000
+......\glue(\parfillskip) 0.0 plus 1.0fil
+......\glue(\rightskip) 0.0 plus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+....\rule(*+*)x0.0
+....\glue 0.0 plus 1.0fil minus 1.0fil
+....\vbox(34.0+0.0)x155.0, glue set 10.05556fil
+.....\glue 0.0 plus -2.0
+.....\glue(\splittopskip) 3.16669 plus 2.0
+.....\hbox(6.83331+0.0)x155.0, glue set 51.72221fil
+......\hbox(0.0+0.0)x0.0
+......\rule(*+*)x0.0
+......\penalty 10000
+......\glue 20.0
+......\glue 0.0
+......\OT1/cmr/m/n/10 2
+......\penalty 10000
+......\glue 3.33333 plus 1.66666 minus 1.11111
+......\OT1/cmr/m/n/10 P
+......\kern-0.27779
+......\OT1/cmr/m/n/10 e
+......\discretionary
+.......\OT1/cmr/m/n/10 -
+......\OT1/cmr/m/n/10 t
+......\OT1/cmr/m/n/10 e
+......\OT1/cmr/m/n/10 r
+......\penalty 10000
+......\glue(\parfillskip) 0.0 plus 1.0fil
+......\glue(\rightskip) 0.0 plus 1.0fil
+.....\glue(\parskip) 0.0 plus 0.3
+.....\glue(\parskip) 0.0
+.....\glue(\baselineskip) 5.55556
+.....\hbox(6.44444+1.94444)x155.0, glue set 31.11104fil
+......\hbox(0.0+0.0)x0.0
+......\rule(*+*)x0.0
+......\penalty 10000
+......\glue 30.0
+......\glue 0.0
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 :
+......\OT1/cmr/m/n/10 5
+......\OT1/cmr/m/n/10 ;
+......\glue 3.33333 plus 2.49998 minus 0.74074
+......\OT1/cmr/m/n/10 3
+......\OT1/cmr/m/n/10 :
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 { (ligature --)
+......\discretionary
+......\OT1/cmr/m/n/10 1
+......\OT1/cmr/m/n/10 3
+......\OT1/cmr/m/n/10 ,
+......\kern 0.0
+......\glue 3.33333 plus 2.08331 minus 0.88889
+......\OT1/cmr/m/n/10 1
+......\kern 0.0
+......\penalty 10000
+......\glue(\parfillskip) 0.0 plus 1.0fil
+......\glue(\rightskip) 0.0 plus 1.0fil
+.....\glue 0.0 plus 1.0fil
+....\hbox(4.30554+1.94444)x0.0, glue set - 5.55557fil
+.....\hbox(4.30554+1.94444)x5.55557
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+...\kern -1.94444
+...\penalty 0
+...\penalty 10000
+...\penalty 0
+...\glue 12.0 plus 4.0 minus 3.0
+...\glue 0.0 plus 1.0fil
+...\glue 0.0
+...\glue 0.0 plus 0.0001fil
+..\glue(\baselineskip) 23.55556
+..\hbox(6.44444+0.0)x345.0
+...\hbox(6.44444+0.0)x345.0, glue set 170.0fil
+....\glue 0.0 plus 1.0fil
+....\OT1/cmr/m/n/10 2
+....\glue 0.0 plus 1.0fil
+(bibleref-sbl-16.aux)
