@@ -626,7 +626,7 @@
                   {
                     \peek_analysis_map_break:n
                       {
-                        \exp_after:wN
+                        \exp_after:w
                         \@@_frontmatter_peek:
                         ##1
                       }
@@ -689,39 +689,15 @@
   {
     \EditInstance { heading } { part }
       {
-        , placement            = top
-        , after-penalty-vspace = 41pt
+        , after-penalty-vspace = 52.5pt
         , after-vspace         = 37pt
-        , number-format        =
-        , prefix               =
+        , force-unnumbered     = true
         , heading-decls        = \singlespacing
                                  \normalfont \normalsize
                                  \centering
+        , placement            = top
         , title-decls          =
-      }
-    \EditInstance { headformat } { part }
-      {
-        , title-format = \MakeUppercase {#1}
-        , number-title-sep = 12pt
-      }
-    \DeclareDocumentCommand \part { s = { shorttitle } o m }
-      {
-        \bool_if:nTF {#1}
-          {
-            \ParseLaTeXeHeading { part } {#1} {#2} {#3}
-          }
-          {
-            \tl_if_novalue:nTF {#2}
-              {
-                \ParseLaTeXeHeading { part } { \c_true_bool }
-                  { shorttitle = {#3} } {#3}
-              }
-              {
-                \ParseLaTeXeHeading { part } { \c_true_bool }
-                  {#2} {#3}
-              }
-          }
-        \@@_after_head_correction:
+        , title-format         = \MakeUppercase {#1}
       }
     \EditInstance { heading } { section }
       {
@@ -762,7 +738,6 @@
     \EditInstance { heading } { subparagraph }
       {
         , before-vspace = 37pt
-        , after-vspace  = 1em
         , heading-decls = \normalfont \normalsize \bfseries
       }
     \EditInstance { headformat } { subparagraph }
@@ -777,6 +752,8 @@
       { \@@_before_head_correction: }
     \hook_gput_code:nnn { cmd / paragraph / before } { sblarticle }
       { \@@_before_head_correction: }
+    \hook_gput_code:nnn { cmd / part / after } { sblarticle }
+      { \@@_after_head_correction: }
     \hook_gput_code:nnn { cmd / section / after } { sblarticle }
       { \@@_after_head_correction: }
     \hook_gput_code:nnn { cmd / subsection / after } { sblarticle }
@@ -963,10 +940,7 @@
             \MakeUppercase { \appendixname }
             \int_compare:nNnT { \sblarticle@appendix@state } > { 1 }
               {
-                \skip_horizontal:n
-                  {
-                    \InstanceValue { headformat } { part } { prefix-number-sep }
-                  }
+                \InstanceValue { headformat } { part } { separator-a }
                 #1
               }
             : \enspace
@@ -1178,30 +1152,33 @@
     \IfDocumentMetadataTF
       {
         \addtocontents { toc } { \sblarticle@appendices 1 }
-        \cs_new:Nn \@@_appendix_number_format:n
+        \cs_new:Nn \@@_appendix_number_format:
           {
             \int_compare:nNnT
               { \sblarticle@appendix@state } > { 1 }
-              { \theheading }
+              { \thepart }
           }
-        \cs_new:Nn \@@_appendix_prefix_number_sep:
+        \cs_new:Nn \@@_appendix_separator_a:
           {
-            \int_compare:nNnTF
+            \int_compare:nNnT
               { \sblarticle@appendix@state } > { 1 }
-              { 0.5em }
-              { 0em }
+              {
+                \skip_horizontal:n { 0.5em }
+              }
           }
         \EditInstance { heading } { part }
           {
-            , after-penalty-vspace = 35.7pt
-            , number-format        = \@@_appendix_number_format:n
-            , prefix               = \MakeUppercase { \appendixname }
+            , after-penalty-vspace = 47.5pt
+            , force-unnumbered     = false
+            , number-format        = \@@_appendix_number_format:
+            , text                 = \appendixname
+            , text-format          = \MakeUppercase {##1}
+            , title-format         = \MakeUppercase {##1}
           }
         \EditInstance { headformat } { part }
           {
-            , title-format      = \MakeUppercase {##1}
-            , number-title-sep  = 12pt
-            , prefix-number-sep = \@@_appendix_prefix_number_sep:
+            , separator-a = \@@_appendix_separator_a:
+            , separator-b = \par \nobreak \vspace { 12pt }
           }
         \DeclareDocumentCommand \part { s = { shorttitle } o m }
           {

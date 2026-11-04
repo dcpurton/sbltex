@@ -6,8 +6,9 @@ Completed box being shipped out [1]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -35,6 +36,9 @@ Completed box being shipped out [1]
 ...\glue(\topskip) 10.0
 ...\hbox(0.0+0.0)x0.0, direction TLT
 ...\glue 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 0.0 plus 1.0
+...\glue 0.0 plus -1.0
 ...\latelua0{}
 ...\penalty 10000
 ...\glue(\parskip) 0.0 plus 1.0
@@ -49,6 +53,7 @@ Completed box being shipped out [1]
 .....\localrightbox=null
 ....\hbox(0.0+0.0)x0.0, direction TLT
 ....\glue 0.0
+....\write1{\new@label@record{heading*.0}{{pagenum}{\__property_code_pagenum: }}}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/Baskervaldx(0)/m/sc/14.4 P
@@ -60,7 +65,11 @@ Completed box being shipped out [1]
 ....\TU/Baskervaldx(0)/m/sc/14.4 󰀞
 ....\penalty 10000
 ....\TU/Baskervaldx(0)/m/sc/14.4  
-....\glue 0.0 plus 2.16 minus 1.44
+....\glue(\spaceskip) 0.0 plus 2.16 minus 1.44
+....\TU/Baskervaldx(0)/m/sc/14.4  
+....\glue -4.31999
+....\pdfliteral page <lua data reference ...>
+....\pdfliteral page <lua data reference ...>
 ....\TU/Baskervaldx(0)/m/sc/14.4 1
 ....\penalty 10000
 ....\kern-0.36 (right margin)
@@ -68,6 +77,7 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0 plus 1.0fil
 ...\penalty 10000
 ...\glue 12.0
+...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 8.352
@@ -82,8 +92,6 @@ Completed box being shipped out [1]
 .....\localleftbox=null
 .....\localrightbox=null
 ....\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
-....\pdfliteral page <lua data reference ...>
 ....\TU/Baskervaldx(0)/m/sc/14.4 T
 ....\kern-0.4032 (font)
 ....\TU/Baskervaldx(0)/m/sc/14.4 󰀒
@@ -141,8 +149,9 @@ Completed box being shipped out [2]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -220,8 +229,9 @@ Completed box being shipped out [3]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -298,6 +308,9 @@ Completed box being shipped out [3]
 ....\penalty 10000
 ....\glue 36.135
 ....\glue 0.0
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\latelua0{}
 ....\penalty 10000
 ....\glue(\parskip) 0.0 plus 1.0
@@ -312,11 +325,16 @@ Completed box being shipped out [3]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.1}{{pagenum}{\__property_code_pagenum: }}}
 .....\penalty 10000
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/sc/14.4  
-.....\glue 0.0 plus 2.16 minus 1.44
+.....\glue(\spaceskip) 0.0 plus 2.16 minus 1.44
+.....\TU/Baskervaldx(0)/m/n/14.4  
+.....\glue -4.31999
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/n/14.4 1
 .....\penalty 10000
 .....\kern-0.36 (right margin)
@@ -324,6 +342,7 @@ Completed box being shipped out [3]
 .....\glue(\rightskip) 0.0 plus 1.0fil
 ....\penalty 10000
 ....\glue 12.0
+....\glue 0.0
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 7.9776
@@ -366,8 +385,8 @@ Completed box being shipped out [3]
 ....\marks2{\__mark_value:nn {4}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives Font Selection}}}
 ....\marks3{\__mark_value:nn {5}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives Font Selection}}}
 ....\write1{\@writefile{toc}{\protect \contentsline {chapter}{\protect \numberline {1}Font Selection}{\thepage }{target*.2}\protected@file@percent }}
-....\write1{\@writefile{lof}{\protect \addvspace {10\p@ }}}
-....\write1{\@writefile{lot}{\protect \addvspace {10\p@ }}}
+....\write1{\@writefile{lof}{\addvspace {10pt}}}
+....\write1{\@writefile{lot}{\addvspace {10pt}}}
 ....\penalty 10000
 ....\glue 36.135 plus 12.0 minus 6.0
 ....\glue(\parskip) 0.0 plus 1.0
@@ -380,10 +399,13 @@ Completed box being shipped out [3]
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
+.....\write1{\new@label@record{heading*.2}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
 .....\hbox(0.0+0.0)x0.0, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
 ......\hbox(0.0+0.0)x0.0, direction TLT
-......\penalty 10000
-......\glue 0.0
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\penalty 10000
 .....\kern0.05 (font)
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
@@ -512,17 +534,19 @@ Completed box being shipped out [3]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 5.13
-....\hbox(6.7+0.12)x325.215, glue set 65.80753fil, direction TLT
-.....\kern-0.35 (left margin)
+....\hbox(6.7+0.12)x325.215, glue set 65.63252fil, direction TLT
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
+.....\write1{\new@label@record{heading*.3}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
 .....\hbox(0.0+0.0)x0.0, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
 ......\hbox(0.0+0.0)x0.0, direction TLT
-......\penalty 10000
-......\glue 0.0
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\penalty 10000
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/sc/10 T
@@ -613,7 +637,7 @@ Completed box being shipped out [3]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 4.92
-....\hbox(6.96+2.65)x325.215, glue set - 0.27332, direction TLT
+....\hbox(6.96+2.65)x325.215, glue set 0.90503fil, direction TLT
 .....\kern-0.35 (left margin)
 .....\localpar
 ......\localinterlinepenalty=0
@@ -625,6 +649,7 @@ Completed box being shipped out [3]
 .....\glue 0.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
+.....\write1{\new@label@record{heading*.4}{{pagenum}{\__property_code_pagenum: }}}
 .....\TU/Baskervaldx(0)/m/sc/10 T
 .....\kern-0.28 (font)
 .....\TU/Baskervaldx(0)/m/sc/10 󰀒
@@ -700,10 +725,9 @@ Completed box being shipped out [3]
 .....\kern-0.32 (font)
 .....\TU/Baskervaldx(0)/m/sc/10 󰀑
 .....\write1{\@writefile{toc}{\protect \contentsline {subsubsection}{This Is an Example of a C-Level Heading}{\thepage }{target*.5}\protected@file@percent }}
+.....\glue 0.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
-.....\TU/Baskervaldx(0)/m/n/10  
-.....\glue 7.0
 .....\TU/Baskervaldx(0)/m/n/10 W
 .....\TU/Baskervaldx(0)/m/n/10 h
 .....\TU/Baskervaldx(0)/m/n/10 i
@@ -758,10 +782,15 @@ Completed box being shipped out [3]
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\write1{\new@label@record{heading*.5}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
 .....\hbox(0.0+0.0)x0.0, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
 ......\hbox(0.0+0.0)x0.0, direction TLT
-......\penalty 10000
-......\glue 0.0
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\penalty 10000
 .....\kern0.05 (font)
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
@@ -933,19 +962,21 @@ Completed box being shipped out [3]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 2.65001
-....\hbox(6.7+0.12)x325.215, glue set 65.80753fil, direction TLT
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
-.....\kern-0.35 (left margin)
+....\hbox(6.7+0.12)x325.215, glue set 65.63252fil, direction TLT
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\write1{\new@label@record{heading*.6}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
 .....\hbox(0.0+0.0)x0.0, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
 ......\hbox(0.0+0.0)x0.0, direction TLT
-......\penalty 10000
-......\glue 0.0
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\penalty 10000
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/sc/10 T
@@ -1079,7 +1110,7 @@ Completed box being shipped out [3]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 2.39
-....\hbox(6.96+2.65)x325.215, glue set - 0.27332, direction TLT
+....\hbox(6.96+2.65)x325.215, glue set 0.90503fil, direction TLT
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\kern-0.35 (left margin)
@@ -1093,6 +1124,7 @@ Completed box being shipped out [3]
 .....\glue 0.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
+.....\write1{\new@label@record{heading*.7}{{pagenum}{\__property_code_pagenum: }}}
 .....\TU/Baskervaldx(0)/m/sc/10 T
 .....\kern-0.28 (font)
 .....\TU/Baskervaldx(0)/m/sc/10 󰀒
@@ -1168,10 +1200,9 @@ Completed box being shipped out [3]
 .....\kern-0.32 (font)
 .....\TU/Baskervaldx(0)/m/sc/10 󰀑
 .....\write1{\@writefile{toc}{\protect \contentsline {subsubsection}{This Is an Example of a C-Level Heading}{\thepage }{target*.8}\protected@file@percent }}
+.....\glue 0.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
-.....\TU/Baskervaldx(0)/m/n/10  
-.....\glue 7.0
 .....\TU/Baskervaldx(0)/m/n/10 W
 .....\TU/Baskervaldx(0)/m/n/10 h
 .....\TU/Baskervaldx(0)/m/n/10 i
@@ -1295,8 +1326,8 @@ Completed box being shipped out [3]
 .\pdfliteral page <lua data reference ...>
 <<latex-list-css.html>><<latex-align-css.html>> (sblbook02.aux)
 Package tagpdf Info: Finalizing the tagging structure:
-(tagpdf)             Writing out ~33 structure objects
-(tagpdf)             with ~20 'MC' leaf nodes.
+(tagpdf)             Writing out ~31 structure objects
+(tagpdf)             with ~22 'MC' leaf nodes.
 (tagpdf)             Be patient if there are lots of objects!
 Package tagpdf Info: writing ParentTree
 Package tagpdf Info: writing IDTree

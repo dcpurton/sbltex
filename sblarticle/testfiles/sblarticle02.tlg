@@ -6,8 +6,9 @@ Completed box being shipped out [1]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -161,7 +162,7 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 7.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 3.688
-...\hbox(8.196+2.604)x433.62003, glue set 0.26134, shifted 36.135, direction TLT
+...\hbox(8.196+2.604)x433.62003, glue set 0.303, shifted 36.135, direction TLT
 ....\localpar
 .....\localinterlinepenalty=0
 .....\localbrokenpenalty=0
@@ -210,7 +211,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 n
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 I
 ....\TU/TeXGyreTermesX(0)/m/n/12 t
 ....\TU/TeXGyreTermesX(0)/m/n/12  
@@ -296,7 +297,7 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) -3.0 plus 24.0
 ...\penalty 150
 ...\glue(\baselineskip) 3.7
-...\hbox(8.196+2.616)x433.62003, glue set 0.32967, shifted 36.135, direction TLT
+...\hbox(8.196+2.616)x433.62003, glue set 0.413, shifted 36.135, direction TLT
 ....\TU/TeXGyreTermesX(0)/m/n/12 o
 ....\TU/TeXGyreTermesX(0)/m/n/12 n
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
@@ -316,7 +317,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 h
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 B
 ....\TU/TeXGyreTermesX(0)/m/n/12 l
 ....\TU/TeXGyreTermesX(0)/m/n/12 o
@@ -371,7 +372,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 d
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 N
 ....\kern-0.24 (font)
 ....\TU/TeXGyreTermesX(0)/m/n/12 o
@@ -416,7 +417,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12  
 ....\glue(\rightskip) -3.0 plus 24.0
 ...\glue(\baselineskip) 3.688
-...\hbox(8.196+2.616)x433.62003, glue set 0.34683, shifted 36.135, direction TLT
+...\hbox(8.196+2.616)x433.62003, glue set 0.3885, shifted 36.135, direction TLT
 ....\TU/TeXGyreTermesX(0)/m/n/12 t
 ....\TU/TeXGyreTermesX(0)/m/n/12 h
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
@@ -468,7 +469,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 D
 ....\TU/TeXGyreTermesX(0)/m/n/12 o
 ....\TU/TeXGyreTermesX(0)/m/n/12 u
@@ -541,7 +542,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12  
 ....\glue(\rightskip) -3.0 plus 24.0
 ...\glue(\baselineskip) 3.688
-...\hbox(8.196+2.616)x433.62003, glue set 0.69383, shifted 36.135, direction TLT
+...\hbox(8.196+2.616)x433.62003, glue set 0.7355, shifted 36.135, direction TLT
 ....\TU/TeXGyreTermesX(0)/m/n/12 a
 ....\TU/TeXGyreTermesX(0)/m/n/12 r
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
@@ -559,7 +560,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 d
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 T
 ....\TU/TeXGyreTermesX(0)/m/n/12 h
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
@@ -667,7 +668,7 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) -3.0 plus 24.0
 ...\penalty 150
 ...\glue(\baselineskip) 3.688
-...\hbox(8.196+2.616)x433.62003, glue set 92.16798fil, shifted 36.135, direction TLT
+...\hbox(8.196+2.616)x433.62003, glue set 93.16798fil, shifted 36.135, direction TLT
 ....\TU/TeXGyreTermesX(0)/m/n/12 q
 ....\kern-0.12 (font)
 ....\TU/TeXGyreTermesX(0)/m/n/12 u
@@ -676,7 +677,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 N
 ....\kern-0.24 (font)
 ....\TU/TeXGyreTermesX(0)/m/n/12 o
@@ -1089,7 +1090,7 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 3.688
-...\hbox(8.196+2.604)x433.62003, glue set 0.6027, shifted 36.135, direction TLT
+...\hbox(8.196+2.604)x433.62003, glue set 0.64438, shifted 36.135, direction TLT
 ....\localpar
 .....\localinterlinepenalty=0
 .....\localbrokenpenalty=0
@@ -1138,7 +1139,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 n
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 I
 ....\TU/TeXGyreTermesX(0)/m/n/12 t
 ....\TU/TeXGyreTermesX(0)/m/n/12  
@@ -1212,7 +1213,7 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) -3.0 plus 24.0
 ...\penalty 150
 ...\glue(\baselineskip) 3.7
-...\hbox(8.196+2.616)x433.62003, glue set 0.01016, shifted 36.135, direction TLT
+...\hbox(8.196+2.616)x433.62003, glue set 0.0935, shifted 36.135, direction TLT
 ....\TU/TeXGyreTermesX(0)/m/n/12 i
 ....\TU/TeXGyreTermesX(0)/m/n/12 n
 ....\discretionary (penalty 50)
@@ -1244,7 +1245,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 h
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 B
 ....\TU/TeXGyreTermesX(0)/m/n/12 l
 ....\TU/TeXGyreTermesX(0)/m/n/12 o
@@ -1299,7 +1300,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 d
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 N
 ....\kern-0.24 (font)
 ....\TU/TeXGyreTermesX(0)/m/n/12 o
@@ -1334,7 +1335,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12  
 ....\glue(\rightskip) -3.0 plus 24.0
 ...\glue(\baselineskip) 3.688
-...\hbox(8.196+2.616)x433.62003, glue set 0.22183, shifted 36.135, direction TLT
+...\hbox(8.196+2.616)x433.62003, glue set 0.2635, shifted 36.135, direction TLT
 ....\TU/TeXGyreTermesX(0)/m/n/12 u
 ....\TU/TeXGyreTermesX(0)/m/n/12 s
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
@@ -1396,7 +1397,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 D
 ....\TU/TeXGyreTermesX(0)/m/n/12 o
 ....\TU/TeXGyreTermesX(0)/m/n/12 u
@@ -1459,7 +1460,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12  
 ....\glue(\rightskip) -3.0 plus 24.0
 ...\glue(\baselineskip) 3.688
-...\hbox(8.196+2.616)x433.62003, glue set 0.02733, shifted 36.135, direction TLT
+...\hbox(8.196+2.616)x433.62003, glue set 0.069, shifted 36.135, direction TLT
 ....\TU/TeXGyreTermesX(0)/m/n/12 m
 ....\TU/TeXGyreTermesX(0)/m/n/12 a
 ....\TU/TeXGyreTermesX(0)/m/n/12 t
@@ -1487,7 +1488,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 d
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 T
 ....\TU/TeXGyreTermesX(0)/m/n/12 h
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
@@ -1590,7 +1591,7 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) -3.0 plus 24.0
 ...\penalty 150
 ...\glue(\baselineskip) 3.688
-...\hbox(8.196+2.616)x433.62003, glue set 74.50398fil, shifted 36.135, direction TLT
+...\hbox(8.196+2.616)x433.62003, glue set 75.50398fil, shifted 36.135, direction TLT
 ....\TU/TeXGyreTermesX(0)/m/n/12 t
 ....\TU/TeXGyreTermesX(0)/m/n/12 h
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
@@ -1604,7 +1605,7 @@ Completed box being shipped out [1]
 ....\TU/TeXGyreTermesX(0)/m/n/12 e
 ....\TU/TeXGyreTermesX(0)/m/n/12 .
 ....\TU/TeXGyreTermesX(0)/m/n/12  
-....\glue(\spaceskip) 1.0
+....\glue(\spaceskip) 0.0
 ....\TU/TeXGyreTermesX(0)/m/n/12 N
 ....\kern-0.24 (font)
 ....\TU/TeXGyreTermesX(0)/m/n/12 o
@@ -1895,11 +1896,6 @@ Completed box being shipped out [1]
 .\kern680.43001
 .\pdfliteral page <lua data reference ...>
 <<latex-list-css.html>><<latex-align-css.html>> (sblarticle02.aux)
-LaTeX Warning: There were undefined references.
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-Package biblatex Warning: Please (re)run Biber on the file:
-(biblatex)                sblarticle02
-(biblatex)                and rerun LaTeX afterwards.
 Package tagpdf Info: Finalizing the tagging structure:
 (tagpdf)             Writing out ~17 structure objects
 (tagpdf)             with ~8 'MC' leaf nodes.

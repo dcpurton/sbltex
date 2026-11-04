@@ -1,124 +1,17 @@
 This is a generated file for the l3build validation system.
 Don't change this file in any respect.
-Package tagpdf Warning: Parent-Child 'pdf2:Sect' --> 'pdf:TOCI'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 6, Sect --> struct 9, TOCI
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 9, TOCI --> struct 10, text-unit
 (../mt-cmr.cfg
 File: mt-cmr.cfg ....-..-.. v... microtype config. file: Computer Modern Roman (RS)
 )
-Package tagpdf Warning: Parent-Child 'pdf2:Sect' --> 'pdf:TOCI'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 6, Sect --> struct 13, TOCI
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 13, TOCI --> struct 14, text-unit
-Package tagpdf Warning: Parent-Child 'pdf2:Sect' --> 'pdf:TOCI'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 6, Sect --> struct 17, TOCI
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 17, TOCI --> struct 18, text-unit
-Package tagpdf Warning: Parent-Child 'pdf2:Sect' --> 'pdf:TOCI'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 6, Sect --> struct 21, TOCI
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 21, TOCI --> struct 22, text-unit
-Package tagpdf Warning: Parent-Child 'pdf2:Sect' --> 'pdf:TOCI'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 6, Sect --> struct 25, TOCI
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 25, TOCI --> struct 26, text-unit
-Package tagpdf Warning: Parent-Child 'pdf2:Sect' --> 'pdf:TOCI'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 6, Sect --> struct 29, TOCI
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 29, TOCI --> struct 30, text-unit
-Package tagpdf Warning: Parent-Child 'pdf2:Sect' --> 'pdf:TOCI'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 6, Sect --> struct 33, TOCI
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 33, TOCI --> struct 34, text-unit
-Package tagpdf Warning: Parent-Child 'pdf2:Sect' --> 'pdf:TOCI'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 6, Sect --> struct 37, TOCI
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 37, TOCI --> struct 38, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 43, TOCI --> struct 44, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 49, TOCI --> struct 50, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 53, TOCI --> struct 54, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 57, TOCI --> struct 58, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 61, TOCI --> struct 62, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 65, TOCI --> struct 66, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 69, TOCI --> struct 70, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 75, TOCI --> struct 76, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 79, TOCI --> struct 80, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 83, TOCI --> struct 84, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 87, TOCI --> struct 88, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 91, TOCI --> struct 92, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 95, TOCI --> struct 96, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 99, TOCI --> struct 100, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 104, TOCI --> struct 105, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 109, TOCI --> struct 110, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 114, TOCI --> struct 115, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 118, TOCI --> struct 119, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 122, TOCI --> struct 123, text-unit
-Package tagpdf Warning: Parent-Child 'pdf:TOCI' --> 'pdf2:Part'.
-(tagpdf)                Relation is not allowed! on line ...
-(tagpdf)                struct 126, TOCI --> struct 127, text-unit
 Completed box being shipped out [1]
 \vbox(608.2275+3.60004)x397.485, direction TLT
 .\hbox(0.0+0.0)x0.0, direction TLT
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -197,6 +90,9 @@ Completed box being shipped out [1]
 ....\penalty 10000
 ....\glue 36.135
 ....\glue 0.0
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\latelua0{}
 ....\penalty 10000
 ....\glue(\parskip) 0.0 plus 1.0
@@ -211,6 +107,7 @@ Completed box being shipped out [1]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.0}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/n/14.4 C
@@ -229,8 +126,8 @@ Completed box being shipped out [1]
 .....\glue(\rightskip) 0.0 plus 1.0fil
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
-....\write1{\@writefile{lof}{\protect \addvspace {10\p@ }}}
-....\write1{\@writefile{lot}{\protect \addvspace {10\p@ }}}
+....\write1{\@writefile{lof}{\addvspace {10pt}}}
+....\write1{\@writefile{lot}{\addvspace {10pt}}}
 ....\penalty 10000
 ....\glue 36.135 plus 12.0 minus 6.0
 ....\glue 0.0 plus 0.2
@@ -758,8 +655,9 @@ Completed box being shipped out [1]
 .....\TU/Baskervaldx(0)/m/sc/10 󰀜
 .....\kern-0.37 (font)
 .....\TU/Baskervaldx(0)/m/sc/10 󰀞
+.....\penalty 10000
 .....\TU/Baskervaldx(0)/m/sc/10  
-.....\glue 0.0 plus 1.5 minus 1.0
+.....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/Baskervaldx(0)/m/sc/10 1
 .....\TU/Baskervaldx(0)/m/sc/10 :
 .....\kern5.0
@@ -2143,8 +2041,9 @@ Completed box being shipped out [2]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -2431,17 +2330,9 @@ Completed box being shipped out [2]
 .\kern608.2275
 .\pdfliteral page <lua data reference ...>
 <<latex-list-css.html>><<latex-align-css.html>> (sblbook01.aux)
-Package tagpdf Warning: The structure Sect can not be closed.
-(tagpdf)                It is not equal to the current structure TOC on the main stack
-Package tagpdf Warning: The structure Sect can not be closed.
-(tagpdf)                It is not equal to the current structure TOC on the main stack
-Package tagpdf Warning: There are still open structures on the stack!
-(tagpdf)                The stack contains {Sect}{Sect},{Document}{Document},{Root}{StructTreeRoot}.
-(tagpdf)                The structures are automatically closed,
-(tagpdf)                but their nesting can be wrong.
 Package tagpdf Info: Finalizing the tagging structure:
-(tagpdf)             Writing out ~129 structure objects
-(tagpdf)             with ~128 'MC' leaf nodes.
+(tagpdf)             Writing out ~73 structure objects
+(tagpdf)             with ~100 'MC' leaf nodes.
 (tagpdf)             Be patient if there are lots of objects!
 Package tagpdf Info: writing ParentTree
 Package tagpdf Info: writing IDTree

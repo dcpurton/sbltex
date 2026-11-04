@@ -11,8 +11,9 @@ Completed box being shipped out [5]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -92,6 +93,9 @@ Completed box being shipped out [5]
 ....\penalty 10000
 ....\glue 36.135
 ....\glue 0.0
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\latelua0{}
 ....\penalty 10000
 ....\glue(\parskip) 0.0 plus 1.0
@@ -106,6 +110,7 @@ Completed box being shipped out [5]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.0}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/n/14.4 C
@@ -124,8 +129,8 @@ Completed box being shipped out [5]
 .....\glue(\rightskip) 0.0 plus 1.0fil
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
-....\write1{\@writefile{lof}{\protect \addvspace {10\p@ }}}
-....\write1{\@writefile{lot}{\protect \addvspace {10\p@ }}}
+....\write1{\@writefile{lof}{\addvspace {10pt}}}
+....\write1{\@writefile{lot}{\addvspace {10pt}}}
 ....\penalty 10000
 ....\glue 36.135 plus 12.0 minus 6.0
 ....\marks1{\__mark_value:nn {1}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives \protect \bbl@ensure@english  {Contents}}}}
@@ -162,8 +167,9 @@ Completed box being shipped out [5]
 .....\TU/Baskervaldx(0)/m/n/10 d
 .....\TU/Baskervaldx(0)/m/n/10 i
 .....\TU/Baskervaldx(0)/m/n/10 x
+.....\penalty 10000
 .....\TU/Baskervaldx(0)/m/n/10  
-.....\glue 0.0 plus 1.5 minus 1.0
+.....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/Baskervaldx(0)/m/n/10 1
 .....\TU/Baskervaldx(0)/m/n/10 :
 .....\kern5.0
@@ -246,8 +252,9 @@ Completed box being shipped out [5]
 .....\TU/Baskervaldx(0)/m/n/10 d
 .....\TU/Baskervaldx(0)/m/n/10 i
 .....\TU/Baskervaldx(0)/m/n/10 x
+.....\penalty 10000
 .....\TU/Baskervaldx(0)/m/n/10  
-.....\glue 0.0 plus 1.5 minus 1.0
+.....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/Baskervaldx(0)/m/n/10 2
 .....\TU/Baskervaldx(0)/m/n/10 :
 .....\kern5.0
@@ -461,8 +468,9 @@ Completed box being shipped out [6]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -509,8 +517,9 @@ Completed box being shipped out [1]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -589,6 +598,9 @@ Completed box being shipped out [1]
 ....\penalty 10000
 ....\glue 36.135
 ....\glue 0.0
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\latelua0{}
 ....\penalty 10000
 ....\glue(\parskip) 0.0 plus 1.0
@@ -604,6 +616,7 @@ Completed box being shipped out [1]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.1}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/n/14.4 A
@@ -616,16 +629,20 @@ Completed box being shipped out [1]
 .....\TU/Baskervaldx(0)/m/n/14.4 d
 .....\TU/Baskervaldx(0)/m/n/14.4 i
 .....\TU/Baskervaldx(0)/m/n/14.4 x
-.....\penalty 10000
 .....\TU/Baskervaldx(0)/m/n/14.4  
 .....\glue 2.88
+.....\TU/Baskervaldx(0)/m/n/14.4  
+.....\glue -4.31999
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/n/14.4 1
-.....\penalty 10000
 .....\penalty 10000
 .....\kern-0.36 (right margin)
 .....\glue(\parfillskip) 0.0
 .....\glue(\rightskip) 0.0 plus 1.0fil
+....\penalty 10000
 ....\glue 12.0
+....\glue 0.0
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 4.1616
@@ -667,8 +684,8 @@ Completed box being shipped out [1]
 ....\marks2{\__mark_value:nn {5}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives First Appendix}}}
 ....\marks3{\__mark_value:nn {6}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives First Appendix}}}
 ....\write1{\@writefile{toc}{\protect \contentsline {chapter}{\protect \numberline {1}First Appendix}{\thepage }{target*.2}\protected@file@percent }}
-....\write1{\@writefile{lof}{\protect \addvspace {10\p@ }}}
-....\write1{\@writefile{lot}{\protect \addvspace {10\p@ }}}
+....\write1{\@writefile{lof}{\addvspace {10pt}}}
+....\write1{\@writefile{lot}{\addvspace {10pt}}}
 ....\penalty 10000
 ....\glue 36.135 plus 12.0 minus 6.0
 ....\glue 0.0 plus 1.0fil
@@ -750,8 +767,9 @@ Completed box being shipped out [2]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -796,8 +814,9 @@ Completed box being shipped out [3]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -872,6 +891,9 @@ Completed box being shipped out [3]
 ....\penalty 10000
 ....\glue 36.135
 ....\glue 0.0
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\latelua0{}
 ....\penalty 10000
 ....\glue(\parskip) 0.0 plus 1.0
@@ -887,6 +909,7 @@ Completed box being shipped out [3]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.2}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/n/14.4 A
@@ -899,15 +922,19 @@ Completed box being shipped out [3]
 .....\TU/Baskervaldx(0)/m/n/14.4 d
 .....\TU/Baskervaldx(0)/m/n/14.4 i
 .....\TU/Baskervaldx(0)/m/n/14.4 x
-.....\penalty 10000
 .....\TU/Baskervaldx(0)/m/n/14.4  
 .....\glue 2.88
+.....\TU/Baskervaldx(0)/m/n/14.4  
+.....\glue -4.31999
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/n/14.4 2
-.....\penalty 10000
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0
 .....\glue(\rightskip) 0.0 plus 1.0fil
+....\penalty 10000
 ....\glue 12.0
+....\glue 0.0
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 4.1616
@@ -951,8 +978,8 @@ Completed box being shipped out [3]
 ....\marks2{\__mark_value:nn {8}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives Second Appendix}}}
 ....\marks3{\__mark_value:nn {9}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives Second Appendix}}}
 ....\write1{\@writefile{toc}{\protect \contentsline {chapter}{\protect \numberline {2}Second Appendix}{\thepage }{target*.3}\protected@file@percent }}
-....\write1{\@writefile{lof}{\protect \addvspace {10\p@ }}}
-....\write1{\@writefile{lot}{\protect \addvspace {10\p@ }}}
+....\write1{\@writefile{lof}{\addvspace {10pt}}}
+....\write1{\@writefile{lot}{\addvspace {10pt}}}
 ....\penalty 10000
 ....\glue 36.135 plus 12.0 minus 6.0
 ....\glue 0.0 plus 1.0fil
@@ -1034,8 +1061,9 @@ Completed box being shipped out [4]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -1080,8 +1108,9 @@ Completed box being shipped out [5]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -1157,6 +1186,9 @@ Completed box being shipped out [5]
 ....\penalty 10000
 ....\glue 36.135
 ....\glue 0.0
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\latelua0{}
 ....\penalty 10000
 ....\glue(\parskip) 0.0 plus 1.0
@@ -1171,6 +1203,7 @@ Completed box being shipped out [5]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.3}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/Baskervaldx(0)/m/n/14.4 B
@@ -1211,8 +1244,8 @@ Completed box being shipped out [5]
 ....\marks2{\__mark_value:nn {11}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives Back Matter Chapter}}}
 ....\marks3{\__mark_value:nn {12}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives Back Matter Chapter}}}
 ....\write1{\@writefile{toc}{\protect \contentsline {chapter}{Back Matter Chapter}{\thepage }{target*.4}\protected@file@percent }}
-....\write1{\@writefile{lof}{\protect \addvspace {10\p@ }}}
-....\write1{\@writefile{lot}{\protect \addvspace {10\p@ }}}
+....\write1{\@writefile{lof}{\addvspace {10pt}}}
+....\write1{\@writefile{lot}{\addvspace {10pt}}}
 ....\penalty 10000
 ....\glue 36.135 plus 12.0 minus 6.0
 ....\glue 0.0 plus 1.0fil
@@ -1294,8 +1327,8 @@ Completed box being shipped out [5]
 <<latex-list-css.html>><<latex-align-css.html>> (sblbook08.aux)
 LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 Package tagpdf Info: Finalizing the tagging structure:
-(tagpdf)             Writing out ~28 structure objects
-(tagpdf)             with ~33 'MC' leaf nodes.
+(tagpdf)             Writing out ~24 structure objects
+(tagpdf)             with ~35 'MC' leaf nodes.
 (tagpdf)             Be patient if there are lots of objects!
 Package tagpdf Info: writing ParentTree
 Package tagpdf Info: writing IDTree

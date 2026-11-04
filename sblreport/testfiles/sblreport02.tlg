@@ -9,8 +9,9 @@ Completed box being shipped out [1]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -45,7 +46,7 @@ Completed box being shipped out [1]
 ....\pdflinkstate 0
 ...\glue 25.0
 ...\glue(\lineskip) 0.0
-...\vbox(650.43001+0.0)x469.75502, glue set 159.71295fil, direction TLT
+...\vbox(650.43001+0.0)x469.75502, glue set 159.41298fil, direction TLT
 ....\write-{}
 ....\write1{\babel@aux{english}{}}
 ....\pdfdest name{Doc-Start} xyz
@@ -54,8 +55,11 @@ Completed box being shipped out [1]
 ....\glue(\topskip) 12.0
 ....\rule(0.0+0.0)x*
 ....\penalty 10000
-....\glue 35.7
+....\glue 36.0
 ....\glue 0.0
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\glue 14.5
 ....\pdfdest name{chapter*.1} xyz
 ....\pdfdest name{chapter*.1} xyz
@@ -74,6 +78,7 @@ Completed box being shipped out [1]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.0}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 C
@@ -92,8 +97,8 @@ Completed box being shipped out [1]
 .....\glue(\rightskip) 0.0 plus 1.0fil
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
-....\write1{\@writefile{lof}{\protect \addvspace {10\p@ }}}
-....\write1{\@writefile{lot}{\protect \addvspace {10\p@ }}}
+....\write1{\@writefile{lof}{\addvspace {10pt}}}
+....\write1{\@writefile{lot}{\addvspace {10pt}}}
 ....\penalty 10000
 ....\glue 37.0
 ....\rule(0.0+0.0)x*
@@ -127,8 +132,9 @@ Completed box being shipped out [1]
 .....\TU/TeXGyreTermesX(0)/m/n/12 R
 .....\kern-0.42 (font)
 .....\TU/TeXGyreTermesX(0)/m/n/12 T
+.....\penalty 10000
 .....\TU/TeXGyreTermesX(0)/m/n/12  
-.....\glue 0.0 plus 1.5 minus 1.0
+.....\glue(\spaceskip) 0.0
 .....\TU/TeXGyreTermesX(0)/m/n/12 1
 .....\TU/TeXGyreTermesX(0)/m/n/12 :
 .....\kern6.0
@@ -224,8 +230,9 @@ Completed box being shipped out [1]
 .....\TU/TeXGyreTermesX(0)/m/n/12 T
 .....\TU/TeXGyreTermesX(0)/m/n/12 E
 .....\TU/TeXGyreTermesX(0)/m/n/12 R
+.....\penalty 10000
 .....\TU/TeXGyreTermesX(0)/m/n/12  
-.....\glue 0.0 plus 1.5 minus 1.0
+.....\glue(\spaceskip) 0.0
 .....\TU/TeXGyreTermesX(0)/m/n/12 1
 .....\TU/TeXGyreTermesX(0)/m/n/12 :
 .....\kern6.0
@@ -1674,8 +1681,9 @@ Completed box being shipped out [2]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -1715,6 +1723,9 @@ Completed box being shipped out [2]
 ....\glue(\topskip) 12.0
 ....\hbox(0.0+0.0)x0.0, direction TLT
 ....\glue 0.0 plus 1.0fil
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\glue 14.5
 ....\pdfdest name{part.1} xyz
 ....\pdfdest name{part.1} xyz
@@ -1733,6 +1744,7 @@ Completed box being shipped out [2]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.1}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 P
@@ -1743,13 +1755,18 @@ Completed box being shipped out [2]
 .....\TU/TeXGyreTermesX(0)/m/n/12 T
 .....\penalty 10000
 .....\TU/TeXGyreTermesX(0)/m/n/12  
-.....\glue 0.0 plus 1.5 minus 1.0
+.....\glue(\spaceskip) 0.0
+.....\TU/TeXGyreTermesX(0)/m/n/12  
+.....\glue -3.0
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 1
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0
 .....\glue(\rightskip) 0.0 plus 1.0fil
 ....\penalty 10000
 ....\glue 12.0
+....\glue 0.0
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 6.388
@@ -1851,8 +1868,9 @@ Completed box being shipped out [3]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -1887,13 +1905,16 @@ Completed box being shipped out [3]
 ....\pdflinkstate 0
 ...\glue 25.0
 ...\glue(\lineskip) 0.0
-...\vbox(650.43001+0.0)x469.75502, glue set 392.19064fil, direction TLT
+...\vbox(650.43001+0.0)x469.75502, glue set 391.89066fil, direction TLT
 ....\write-{}
 ....\glue(\topskip) 12.0
 ....\rule(0.0+0.0)x*
 ....\penalty 10000
-....\glue 35.7
+....\glue 36.0
 ....\glue 0.0
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\glue 14.5
 ....\pdfdest name{chapter.1} xyz
 ....\pdfdest name{chapter.1} xyz
@@ -1912,6 +1933,7 @@ Completed box being shipped out [3]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.2}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 C
@@ -1926,13 +1948,18 @@ Completed box being shipped out [3]
 .....\TU/TeXGyreTermesX(0)/m/n/12 R
 .....\penalty 10000
 .....\TU/TeXGyreTermesX(0)/m/n/12  
-.....\glue 0.0 plus 1.5 minus 1.0
+.....\glue(\spaceskip) 0.0
+.....\TU/TeXGyreTermesX(0)/m/n/12  
+.....\glue -3.0
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 1
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0
 .....\glue(\rightskip) 0.0 plus 1.0fil
 ....\penalty 10000
 ....\glue 12.0
+....\glue 0.0
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 6.22
@@ -2011,8 +2038,8 @@ Completed box being shipped out [3]
 ....\marks1{\__mark_value:nn {3}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives \MakeUppercase    []{\protect \bbl@ensure@english  {Chapter}\ 1. \ This Is an Example of a Chapter Heading}}}}
 ....\marks2{\__mark_value:nn {4}{}}
 ....\write1{\@writefile{toc}{\protect \contentsline {chapter}{\protect \numberline {1}This Is an Example of a Chapter Heading}{\thepage }{chapter.1}\protected@file@percent }}
-....\write1{\@writefile{lof}{\protect \addvspace {10\p@ }}}
-....\write1{\@writefile{lot}{\protect \addvspace {10\p@ }}}
+....\write1{\@writefile{lof}{\addvspace {10pt}}}
+....\write1{\@writefile{lot}{\addvspace {10pt}}}
 ....\penalty 10000
 ....\glue 37.0
 ....\rule(0.0+0.0)x*
@@ -2023,29 +2050,36 @@ Completed box being shipped out [3]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 6.04
-....\hbox(8.292+2.472)x469.75502, glue set 113.19151fil, direction TLT
+....\hbox(8.292+2.472)x442.75502, glue set 113.19151fil, shifted 27.0, direction TLT
 .....\glue(\leftskip) 0.0 plus 1.0fil
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
-.....\hbox(8.256+0.156)x27.0, direction TLT
-......\penalty 10000
-......\hbox(0.0+0.0)x0.0, direction TLT
-.......\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
-........\pdfliteral page <lua data reference ...>
-........\pdfliteral page <lua data reference ...>
-........\pdfdest name{section.1.1} xyz
-........\pdfdest name{section.1.1} xyz
-........\penalty 10000
-......\kern0.0
-......\glue 0.0
-......\TU/TeXGyreTermesX(0)/b/n/12 1
-......\TU/TeXGyreTermesX(0)/b/n/12 .
-......\TU/TeXGyreTermesX(0)/b/n/12 1
-......\TU/TeXGyreTermesX(0)/b/n/12  
-......\glue 9.0
+.....\write1{\new@label@record{heading*.3}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
+.....\hbox(8.256+0.156)x0.0, glue set - 27.0fil, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\hbox(8.256+0.156)x27.0, direction TLT
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
+.........\pdfdest name{section.1.1} xyz
+.........\pdfdest name{section.1.1} xyz
+.........\penalty 10000
+.......\kern0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/b/n/12 1
+.......\TU/TeXGyreTermesX(0)/b/n/12 .
+.......\TU/TeXGyreTermesX(0)/b/n/12 1
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/b/n/12  
+.......\glue 9.0
+.......\TU/TeXGyreTermesX(0)/b/n/12  
+.......\glue -3.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/b/n/12 T
@@ -2129,31 +2163,38 @@ Completed box being shipped out [3]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 3.832
-....\hbox(8.196+2.616)x469.75502, glue set 117.1515fil, direction TLT
+....\hbox(8.196+2.616)x433.75502, glue set 117.1515fil, shifted 36.0, direction TLT
 .....\glue(\leftskip) 0.0 plus 1.0fil
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
-.....\hbox(8.112+0.132)x36.0, direction TLT
-......\penalty 10000
-......\hbox(0.0+0.0)x0.0, direction TLT
-.......\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
-........\pdfliteral page <lua data reference ...>
-........\pdfliteral page <lua data reference ...>
-........\pdfdest name{subsection.1.1.1} xyz
-........\pdfdest name{subsection.1.1.1} xyz
-........\penalty 10000
-......\kern0.0
-......\glue 0.0
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12  
-......\glue 9.0
+.....\write1{\new@label@record{heading*.4}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
+.....\hbox(8.112+0.132)x0.0, glue set - 36.0fil, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\hbox(8.112+0.132)x36.0, direction TLT
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
+.........\pdfdest name{subsection.1.1.1} xyz
+.........\pdfdest name{subsection.1.1.1} xyz
+.........\penalty 10000
+.......\kern0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/m/n/12  
+.......\glue 9.0
+.......\TU/TeXGyreTermesX(0)/m/n/12  
+.......\glue -3.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 T
@@ -2230,32 +2271,39 @@ Completed box being shipped out [3]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 3.496
-....\hbox(8.388+2.46)x469.75502, glue set 218.77502fil, direction TLT
+....\hbox(8.388+2.46)x424.75502, glue set 218.77502fil, shifted 45.0, direction TLT
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
-.....\hbox(8.196+0.156)x45.0, direction TLT
-......\penalty 10000
-......\hbox(0.0+0.0)x0.0, direction TLT
-.......\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
-........\pdfliteral page <lua data reference ...>
-........\pdfliteral page <lua data reference ...>
-........\pdfdest name{subsubsection.1.1.1.1} xyz
-........\pdfdest name{subsubsection.1.1.1.1} xyz
-........\penalty 10000
-......\kern0.0
-......\glue 0.0
-......\TU/TeXGyreTermesX(0)/b/it/12 1
-......\TU/TeXGyreTermesX(0)/b/it/12 .
-......\TU/TeXGyreTermesX(0)/b/it/12 1
-......\TU/TeXGyreTermesX(0)/b/it/12 .
-......\TU/TeXGyreTermesX(0)/b/it/12 1
-......\TU/TeXGyreTermesX(0)/b/it/12 .
-......\TU/TeXGyreTermesX(0)/b/it/12 1
-......\TU/TeXGyreTermesX(0)/b/it/12  
-......\glue 9.0
+.....\write1{\new@label@record{heading*.5}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
+.....\hbox(8.196+0.156)x0.0, glue set - 45.0fil, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\hbox(8.196+0.156)x45.0, direction TLT
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
+.........\pdfdest name{subsubsection.1.1.1.1} xyz
+.........\pdfdest name{subsubsection.1.1.1.1} xyz
+.........\penalty 10000
+.......\kern0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/b/it/12 1
+.......\TU/TeXGyreTermesX(0)/b/it/12 .
+.......\TU/TeXGyreTermesX(0)/b/it/12 1
+.......\TU/TeXGyreTermesX(0)/b/it/12 .
+.......\TU/TeXGyreTermesX(0)/b/it/12 1
+.......\TU/TeXGyreTermesX(0)/b/it/12 .
+.......\TU/TeXGyreTermesX(0)/b/it/12 1
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/b/it/12  
+.......\glue 9.0
+.......\TU/TeXGyreTermesX(0)/b/it/12  
+.......\glue -3.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/b/it/12 T
@@ -2330,34 +2378,41 @@ Completed box being shipped out [3]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 3.844
-....\hbox(8.196+2.616)x469.75502, glue set 215.64299fil, direction TLT
+....\hbox(8.196+2.616)x415.75502, glue set 215.64299fil, shifted 54.0, direction TLT
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
-.....\hbox(8.112+0.132)x54.0, direction TLT
-......\penalty 10000
-......\hbox(0.0+0.0)x0.0, direction TLT
-.......\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
-........\pdfliteral page <lua data reference ...>
-........\pdfliteral page <lua data reference ...>
-........\pdfdest name{paragraph.1.1.1.1.1} xyz
-........\pdfdest name{paragraph.1.1.1.1.1} xyz
-........\penalty 10000
-......\kern0.0
-......\glue 0.0
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12  
-......\glue 9.0
+.....\write1{\new@label@record{heading*.6}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
+.....\hbox(8.112+0.132)x0.0, glue set - 54.0fil, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\hbox(8.112+0.132)x54.0, direction TLT
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
+.........\pdfdest name{paragraph.1.1.1.1.1} xyz
+.........\pdfdest name{paragraph.1.1.1.1.1} xyz
+.........\penalty 10000
+.......\kern0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/m/n/12  
+.......\glue 9.0
+.......\TU/TeXGyreTermesX(0)/m/n/12  
+.......\glue -3.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 T
@@ -2445,6 +2500,7 @@ Completed box being shipped out [3]
 .......\penalty 10000
 .....\kern0.0
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.7}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/b/n/12 1
@@ -2462,6 +2518,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/b/n/12  
 .....\glue 9.0
+.....\TU/TeXGyreTermesX(0)/b/n/12  
+.....\glue -3.0
 .....\TU/TeXGyreTermesX(0)/b/n/12 T
 .....\TU/TeXGyreTermesX(0)/b/n/12 h
 .....\TU/TeXGyreTermesX(0)/b/n/12 i
@@ -2596,8 +2654,9 @@ Completed box being shipped out [4]
 ..\kern-72.26999
 ..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
 ...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
 ...\hbox(0.0+0.0)x0.0, direction TLT
-....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
 ....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
@@ -2632,13 +2691,16 @@ Completed box being shipped out [4]
 ....\pdflinkstate 0
 ...\glue 25.0
 ...\glue(\lineskip) 0.0
-...\vbox(650.43001+0.0)x469.75502, glue set 368.19571fil, direction TLT
+...\vbox(650.43001+0.0)x469.75502, glue set 367.89575fil, direction TLT
 ....\write-{}
 ....\glue(\topskip) 12.0
 ....\rule(0.0+0.0)x*
 ....\penalty 10000
-....\glue 35.7
+....\glue 36.0
 ....\glue 0.0
+....\penalty 10000
+....\glue 0.0 plus 1.0
+....\glue 0.0 plus -1.0
 ....\glue 14.5
 ....\pdfdest name{appendix.A} xyz
 ....\pdfdest name{appendix.A} xyz
@@ -2657,6 +2719,7 @@ Completed box being shipped out [4]
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x0.0, direction TLT
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.8}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 A
@@ -2671,12 +2734,11 @@ Completed box being shipped out [4]
 .....\TU/TeXGyreTermesX(0)/m/n/12 I
 .....\TU/TeXGyreTermesX(0)/m/n/12 X
 .....\penalty 10000
-.....\glue 0.0
-.....\penalty 10000
-.....\penalty 10000
 .....\glue(\parfillskip) 0.0
 .....\glue(\rightskip) 0.0 plus 1.0fil
+....\penalty 10000
 ....\glue 12.0
+....\glue 0.0
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 6.256
@@ -2757,8 +2819,8 @@ Completed box being shipped out [4]
 ....\marks1{\__mark_value:nn {7}{\protect \foreignlanguage {english}{\protect \bbl@restore@actives \MakeUppercase    []{\protect \bbl@ensure@english  {Appendix}\ 1. \ This Is an Example of an Appendix Heading}}}}
 ....\marks2{\__mark_value:nn {8}{}}
 ....\write1{\@writefile{toc}{\protect \contentsline {chapter}{\protect \numberline {1}This Is an Example of an Appendix Heading}{\thepage }{appendix.A}\protected@file@percent }}
-....\write1{\@writefile{lof}{\protect \addvspace {10\p@ }}}
-....\write1{\@writefile{lot}{\protect \addvspace {10\p@ }}}
+....\write1{\@writefile{lof}{\addvspace {10pt}}}
+....\write1{\@writefile{lot}{\addvspace {10pt}}}
 ....\penalty 10000
 ....\glue 37.0
 ....\rule(0.0+0.0)x*
@@ -2769,29 +2831,36 @@ Completed box being shipped out [4]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 6.04
-....\hbox(8.292+2.472)x469.75502, glue set 86.68352fil, direction TLT
+....\hbox(8.292+2.472)x442.75502, glue set 86.68352fil, shifted 27.0, direction TLT
 .....\glue(\leftskip) 0.0 plus 1.0fil
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
-.....\hbox(8.256+0.156)x27.0, direction TLT
-......\penalty 10000
-......\hbox(0.0+0.0)x0.0, direction TLT
-.......\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
-........\pdfliteral page <lua data reference ...>
-........\pdfliteral page <lua data reference ...>
-........\pdfdest name{appendix.A.1} xyz
-........\pdfdest name{appendix.A.1} xyz
-........\penalty 10000
-......\kern0.0
-......\glue 0.0
-......\TU/TeXGyreTermesX(0)/b/n/12 1
-......\TU/TeXGyreTermesX(0)/b/n/12 .
-......\TU/TeXGyreTermesX(0)/b/n/12 1
-......\TU/TeXGyreTermesX(0)/b/n/12  
-......\glue 9.0
+.....\write1{\new@label@record{heading*.9}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
+.....\hbox(8.256+0.156)x0.0, glue set - 27.0fil, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\hbox(8.256+0.156)x27.0, direction TLT
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
+.........\pdfdest name{appendix.A.1} xyz
+.........\pdfdest name{appendix.A.1} xyz
+.........\penalty 10000
+.......\kern0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/b/n/12 1
+.......\TU/TeXGyreTermesX(0)/b/n/12 .
+.......\TU/TeXGyreTermesX(0)/b/n/12 1
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/b/n/12  
+.......\glue 9.0
+.......\TU/TeXGyreTermesX(0)/b/n/12  
+.......\glue -3.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/b/n/12 T
@@ -2887,31 +2956,38 @@ Completed box being shipped out [4]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 3.832
-....\hbox(8.196+2.616)x469.75502, glue set 91.9875fil, direction TLT
+....\hbox(8.196+2.616)x433.75502, glue set 91.9875fil, shifted 36.0, direction TLT
 .....\glue(\leftskip) 0.0 plus 1.0fil
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
-.....\hbox(8.112+0.132)x36.0, direction TLT
-......\penalty 10000
-......\hbox(0.0+0.0)x0.0, direction TLT
-.......\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
-........\pdfliteral page <lua data reference ...>
-........\pdfliteral page <lua data reference ...>
-........\pdfdest name{subsection.A.1.1} xyz
-........\pdfdest name{subsection.A.1.1} xyz
-........\penalty 10000
-......\kern0.0
-......\glue 0.0
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12  
-......\glue 9.0
+.....\write1{\new@label@record{heading*.10}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
+.....\hbox(8.112+0.132)x0.0, glue set - 36.0fil, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\hbox(8.112+0.132)x36.0, direction TLT
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
+.........\pdfdest name{subsection.A.1.1} xyz
+.........\pdfdest name{subsection.A.1.1} xyz
+.........\penalty 10000
+.......\kern0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/m/n/12  
+.......\glue 9.0
+.......\TU/TeXGyreTermesX(0)/m/n/12  
+.......\glue -3.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 T
@@ -3000,32 +3076,39 @@ Completed box being shipped out [4]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 3.496
-....\hbox(8.388+2.46)x469.75502, glue set 168.43503fil, direction TLT
+....\hbox(8.388+2.46)x424.75502, glue set 168.43503fil, shifted 45.0, direction TLT
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
-.....\hbox(8.196+0.156)x45.0, direction TLT
-......\penalty 10000
-......\hbox(0.0+0.0)x0.0, direction TLT
-.......\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
-........\pdfliteral page <lua data reference ...>
-........\pdfliteral page <lua data reference ...>
-........\pdfdest name{subsubsection.A.1.1.1} xyz
-........\pdfdest name{subsubsection.A.1.1.1} xyz
-........\penalty 10000
-......\kern0.0
-......\glue 0.0
-......\TU/TeXGyreTermesX(0)/b/it/12 1
-......\TU/TeXGyreTermesX(0)/b/it/12 .
-......\TU/TeXGyreTermesX(0)/b/it/12 1
-......\TU/TeXGyreTermesX(0)/b/it/12 .
-......\TU/TeXGyreTermesX(0)/b/it/12 1
-......\TU/TeXGyreTermesX(0)/b/it/12 .
-......\TU/TeXGyreTermesX(0)/b/it/12 1
-......\TU/TeXGyreTermesX(0)/b/it/12  
-......\glue 9.0
+.....\write1{\new@label@record{heading*.11}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
+.....\hbox(8.196+0.156)x0.0, glue set - 45.0fil, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\hbox(8.196+0.156)x45.0, direction TLT
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
+.........\pdfdest name{subsubsection.A.1.1.1} xyz
+.........\pdfdest name{subsubsection.A.1.1.1} xyz
+.........\penalty 10000
+.......\kern0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/b/it/12 1
+.......\TU/TeXGyreTermesX(0)/b/it/12 .
+.......\TU/TeXGyreTermesX(0)/b/it/12 1
+.......\TU/TeXGyreTermesX(0)/b/it/12 .
+.......\TU/TeXGyreTermesX(0)/b/it/12 1
+.......\TU/TeXGyreTermesX(0)/b/it/12 .
+.......\TU/TeXGyreTermesX(0)/b/it/12 1
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/b/it/12  
+.......\glue 9.0
+.......\TU/TeXGyreTermesX(0)/b/it/12  
+.......\glue -3.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/b/it/12 T
@@ -3112,34 +3195,41 @@ Completed box being shipped out [4]
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 3.844
-....\hbox(8.196+2.616)x469.75502, glue set 165.31499fil, direction TLT
+....\hbox(8.196+2.616)x415.75502, glue set 165.31499fil, shifted 54.0, direction TLT
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
-.....\hbox(8.112+0.132)x54.0, direction TLT
-......\penalty 10000
-......\hbox(0.0+0.0)x0.0, direction TLT
-.......\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
-........\pdfliteral page <lua data reference ...>
-........\pdfliteral page <lua data reference ...>
-........\pdfdest name{paragraph.A.1.1.1.1} xyz
-........\pdfdest name{paragraph.A.1.1.1.1} xyz
-........\penalty 10000
-......\kern0.0
-......\glue 0.0
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12 .
-......\TU/TeXGyreTermesX(0)/m/n/12 1
-......\TU/TeXGyreTermesX(0)/m/n/12  
-......\glue 9.0
+.....\write1{\new@label@record{heading*.12}{{pagenum}{\__property_code_pagenum: }}}
+.....\glue 0.0
+.....\hbox(8.112+0.132)x0.0, glue set - 54.0fil, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\hbox(8.112+0.132)x54.0, direction TLT
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0, direction TLT
+........\hbox(0.0+0.0)x0.0, shifted -14.5, direction TLT
+.........\pdfdest name{paragraph.A.1.1.1.1} xyz
+.........\pdfdest name{paragraph.A.1.1.1.1} xyz
+.........\penalty 10000
+.......\kern0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\TU/TeXGyreTermesX(0)/m/n/12 .
+.......\TU/TeXGyreTermesX(0)/m/n/12 1
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/TeXGyreTermesX(0)/m/n/12  
+.......\glue 9.0
+.......\TU/TeXGyreTermesX(0)/m/n/12  
+.......\glue -3.0
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/m/n/12 T
@@ -3239,6 +3329,7 @@ Completed box being shipped out [4]
 .......\penalty 10000
 .....\kern0.0
 .....\glue 0.0
+.....\write1{\new@label@record{heading*.13}{{pagenum}{\__property_code_pagenum: }}}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/b/n/12 1
@@ -3256,6 +3347,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/TeXGyreTermesX(0)/b/n/12  
 .....\glue 9.0
+.....\TU/TeXGyreTermesX(0)/b/n/12  
+.....\glue -3.0
 .....\TU/TeXGyreTermesX(0)/b/n/12 T
 .....\TU/TeXGyreTermesX(0)/b/n/12 h
 .....\TU/TeXGyreTermesX(0)/b/n/12 i
@@ -3408,8 +3501,8 @@ Completed box being shipped out [4]
 <<latex-list-css.html>><<latex-align-css.html>> (sblreport02.aux)
 LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 Package tagpdf Info: Finalizing the tagging structure:
-(tagpdf)             Writing out ~118 structure objects
-(tagpdf)             with ~129 'MC' leaf nodes.
+(tagpdf)             Writing out ~114 structure objects
+(tagpdf)             with ~140 'MC' leaf nodes.
 (tagpdf)             Be patient if there are lots of objects!
 Package tagpdf Info: writing ParentTree
 Package tagpdf Info: writing IDTree

@@ -666,7 +666,7 @@
   {
     \clearpage
     \thispagestyle { empty }
-    \UseTaggingSocket { sblreport / flatblock / begin } { text-unit }
+    \UseTaggingSocket { sblreport / flatblock / begin } { semantic-para }
   }
   {
     \UseTaggingSocket { sblreport / flatblock / end }
@@ -678,7 +678,7 @@
   {
     \clearpage
     \thispagestyle { empty }
-    \UseTaggingSocket { sblreport / flatblock / begin } { text-unit }
+    \UseTaggingSocket { sblreport / flatblock / begin } { semantic-para }
   }
   {
     \UseTaggingSocket { sblreport / flatblock / end }
@@ -690,7 +690,7 @@
   {
     \clearpage
     \thispagestyle { empty }
-    \UseTaggingSocket { sblreport / flatblock / begin } { text-unit }
+    \UseTaggingSocket { sblreport / flatblock / begin } { semantic-para }
   }
   {
     \UseTaggingSocket { sblreport / flatblock / end }
@@ -702,7 +702,7 @@
   {
     \clearpage
     \thispagestyle { empty }
-    \UseTaggingSocket { sblreport / flatblock / begin } { text-unit }
+    \UseTaggingSocket { sblreport / flatblock / begin } { semantic-para }
   }
   {
     \UseTaggingSocket { sblreport / flatblock / end }
@@ -745,16 +745,25 @@
         , heading-decls        = \singlespacing
                                  \normalfont \normalsize
                                  \centering
-        , prefix               = \MakeUppercase { \partname }
-        , title-decls          =
-        , start-code           = \cleardoublepage
+        , placement            = page
+        , placement-start-code = \if@openright
+                                   \cleardoublepage
+                                 \else
+                                   \clearpage
+                                 \fi
                                  \thispagestyle { empty }
+                                 \if@twocolumn
+                                   \onecolumn
+                                   \@tempswafalse
+                                 \fi
                                  \null \vfil
+        , text-format          = \MakeUppercase {#1}
+        , title-decls          =
+        , title-format         = \MakeUppercase {#1}
       }
     \EditInstance { headformat } { part }
       {
-        , title-format     = \MakeUppercase {#1}
-        , number-title-sep = 12pt
+        , separator-b = \par \nobreak \vspace { 12pt }
       }
     \DeclareDocumentCommand \part { s = { shorttitle } o m }
       {
@@ -762,19 +771,19 @@
       }
     \EditInstance { heading } { chapter }
       {
-        , placement            = top
-        , after-penalty-vspace = 35.7pt
+        , after-penalty-vspace = 48pt
         , after-vspace         = 37pt
-        , prefix               = \MakeUppercase { \chaptername }
         , heading-decls        = \singlespacing
                                  \normalfont \normalsize
                                  \centering
+        , placement            = top
+        , text-format          = \MakeUppercase {#1}
         , title-decls          =
+        , title-format         = \MakeUppercase {#1}
       }
     \EditInstance { headformat } { chapter }
       {
-        , title-format     = \MakeUppercase {#1}
-        , number-title-sep = 12pt
+        , separator-b = \par \nobreak \vspace { 12pt }
       }
     \DeclareDocumentCommand \chapter { s = { shorttitle } o m }
       {
@@ -828,7 +837,6 @@
     \EditInstance { heading } { subparagraph }
       {
         , before-vspace = 37pt
-        , after-vspace  = 1em
         , heading-decls = \normalfont \normalsize \bfseries
       }
     \EditInstance { headformat } { subparagraph }
@@ -1037,25 +1045,20 @@
       { chapter }
       {
         \hook_use:nnw { contentsline / number / before } { 1 } {#1}
+        \exp_args:Ne \MakeUppercase
+          {
+            \InstanceValue { heading } { chapter } { text }
+          }
         \int_compare:nNnTF { \int_use:N \sblreport@appendices } = { 1 }
           {
-            \InstanceValue { heading } { chapter } { prefix }
             \int_compare:nNnT { \sblreport@appendix@state } > { 1 }
               {
-                \skip_horizontal:n
-                  {
-                    \InstanceValue
-                      { headformat } { chapter } { prefix-number-sep }
-                  }
+                \InstanceValue { headformat } { chapter } { separator-a }
                 #1
               }
           }
           {
-            \InstanceValue { heading } { chapter } { prefix }
-            \skip_horizontal:n
-              {
-                \InstanceValue { headformat } { chapter } { prefix-number-sep }
-              }
+            \InstanceValue { headformat } { chapter } { separator-a }
             #1
           }
         : \enspace
@@ -1065,11 +1068,11 @@
       { part }
       {
         \hook_use:nnw { contentsline / number / before } { 1 } {#1}
-        \InstanceValue { heading } { part } { prefix }
-        \skip_horizontal:n
+        \exp_args:Ne \MakeUppercase
           {
-            \InstanceValue { headformat } { part } { prefix-number-sep }
+            \InstanceValue { heading } { part } { text }
           }
+        \InstanceValue { headformat } { part } { separator-a }
         #1
         : \enspace
         \hook_use:nnw { contentsline / number / after } { 1 } {#1}
@@ -1087,40 +1090,43 @@
       { \MakeUppercase }
     \cs_set_nopar:Npn \l@part #1#2
       {
-        \socket_assign_plug:nn { sblreport / numberline } { part }
-        \addpenalty { -\@highpenalty }
-        \addvspace { 14.5pt }
-        \group_begin:
-          \centering
-          \skip_set:Nn \leftskip  { \@pnumwidth plus 1.0fil }
-          \skip_set_eq:NN \rightskip \leftskip
+        \int_compare:nNnT { \c@tocdepth } > { -2 }
           {
-            \mode_leave_vertical:
-            \hook_use:nnw { contentsline / text / before } { 4 }
-              { \toclevel@part }
-              {#1}
-              {#2}
-              { \@contentsline@destination }
-            \use:c { contentsline@text@-1@format } {#1}
-            \hook_use:nnw { contentsline / text / after } { 4 }
-              { \toclevel@part }
-              {#1}
-              {#2}
-              { \@contentsline@destination }
-            \hook_use:nnw { contentsline / page / before } { 4 }
-              { \toclevel@part }
-              {#1}
-              {#2}
-              { \@contentsline@destination }
-            \hook_use:nnw { contentsline / page / after } { 4 }
-              { \toclevel@part }
-              {#1}
-              {#2}
-              { \@contentsline@destination }
+            \socket_assign_plug:nn { sblreport / numberline } { part }
+            \addpenalty { -\@highpenalty }
+            \addvspace { 14.5pt }
+            \group_begin:
+              \centering
+              \skip_set:Nn \leftskip  { \@pnumwidth plus 1.0fil }
+              \skip_set_eq:NN \rightskip \leftskip
+              {
+                \mode_leave_vertical:
+                \hook_use:nnw { contentsline / text / before } { 4 }
+                  { \toclevel@part }
+                  {#1}
+                  {#2}
+                  { \@contentsline@destination }
+                \use:c { contentsline@text@-1@format } {#1}
+                \hook_use:nnw { contentsline / text / after } { 4 }
+                  { \toclevel@part }
+                  {#1}
+                  {#2}
+                  { \@contentsline@destination }
+                \hook_use:nnw { contentsline / page / before } { 4 }
+                  { \toclevel@part }
+                  {#1}
+                  {#2}
+                  { \@contentsline@destination }
+                \hook_use:nnw { contentsline / page / after } { 4 }
+                  { \toclevel@part }
+                  {#1}
+                  {#2}
+                  { \@contentsline@destination }
+              }
+              \par
+              \nobreak
+            \group_end:
           }
-          \par
-          \nobreak
-        \group_end:
       }
     \cs_set_nopar:Npn \l@chapter
       {
@@ -1330,27 +1336,28 @@
         \addtocontents { toc } { \sblreport@appendices 1 }
         \addtocontents { toc }
           { \def \protect \chaptername { \appendixname } }
-        \cs_new:Nn \@@_appendix_number_format:n
+        \cs_new:Nn \@@_appendix_number_format:
           {
             \int_compare:nNnT
               { \sblreport@appendix@state } > { 1 }
-              { \theheading }
+              { \thechapter }
           }
-        \cs_new:Nn \@@_appendix_prefix_number_sep:
+        \cs_new:Nn \@@_appendix_separator_a:
           {
-            \int_compare:nNnTF
+            \int_compare:nNnT
               { \sblreport@appendix@state } > { 1 }
-              { 0.5em }
-              { 0em }
+              {
+                \skip_horizontal:n { 0.5em }
+              }
           }
         \EditInstance { heading } { chapter }
           {
-            , number-format = \@@_appendix_number_format:n
-            , prefix        = \MakeUppercase { \appendixname }
+            , number-format = \@@_appendix_number_format:
+            , text          = \appendixname
           }
         \EditInstance { headformat } { chapter }
           {
-            , prefix-number-sep = \@@_appendix_prefix_number_sep:
+            , separator-a = \@@_appendix_separator_a:
           }
         \DeclareDocumentCommand \chapter { s = { shorttitle } o m }
           {

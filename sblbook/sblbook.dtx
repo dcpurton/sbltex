@@ -806,7 +806,7 @@
 \NewDocumentEnvironment { copyrightpage } { }
   {
     \clearpage
-    \UseTaggingSocket { sblbook / flatblock / begin } { text-unit }
+    \UseTaggingSocket { sblbook / flatblock / begin } { semantic-para }
     \thispagestyle { empty }
     \vspace* { 0.5in }
     \noindent
@@ -822,7 +822,7 @@
 \NewDocumentEnvironment { seriespage } { }
   {
     \clearpage
-    \UseTaggingSocket { sblbook / flatblock / begin } { text-unit }
+    \UseTaggingSocket { sblbook / flatblock / begin } { semantic-para }
     \thispagestyle { empty }
     \centering
     \vspace* { 0.5in }
@@ -841,7 +841,7 @@
 \NewDocumentEnvironment { dedication } { }
   {
     \cleardoublepage
-    \UseTaggingSocket { sblbook / flatblock / begin } { text-unit }
+    \UseTaggingSocket { sblbook / flatblock / begin } { semantic-para }
     \int_compare:nNnT { \c@page } < { 5 }
       {
         \int_gset:Nn \c@page { 5 }
@@ -861,7 +861,7 @@
 \NewDocumentEnvironment { epigraph } { }
   {
     \cleardoublepage
-    \UseTaggingSocket { sblbook / flatblock / begin } { text-unit }
+    \UseTaggingSocket { sblbook / flatblock / begin } { semantic-para }
     \int_compare:nNnT { \c@page } < { 5 }
       {
         \int_gset:Nn \c@page { 5 }
@@ -934,32 +934,37 @@
   {
     \EditInstance { heading } { part }
       {
-        , heading-decls = \normalfont \Large \scshape \centering
-        , title-decls   =
-        , start-code    = \cleardoublepage
-                          \thispagestyle { empty }
-                          \null \vfil
+        , heading-decls        = \normalfont \Large \scshape \centering
+        , placement            = page
+        , placement-start-code = \if@openright
+                                   \cleardoublepage
+                                 \else
+                                   \clearpage
+                                 \fi
+                                 \thispagestyle { empty }
+                                 \if@twocolumn
+                                   \onecolumn
+                                   \@tempswafalse
+                                 \fi
+                                 \null \vfil
+        , title-decls          =
       }
     \EditInstance { headformat } { part }
       {
-        , number-title-sep = 12pt
-      }
-    \DeclareDocumentCommand \part { s = { shorttitle } o m }
-      {
-        \ParseLaTeXeHeading { part } {#1} {#2} {#3}
+        , separator-b = \par \nobreak \vspace { 12pt }
       }
     \EditInstance { heading } { chapter }
       {
-        , placement            = top
-        , after-penalty-vspace = 0.5in
+        , after-penalty-vspace = \dim_eval:n { 0.5in + 10pt }
         , after-vspace         = 0.5in plus 12pt minus 6pt
-        , prefix               = 
-        , heading-decls        = \normalfont \normalsize \Large \centering
+        , heading-decls        = \normalfont \Large \centering
+        , placement            = top
+        , text                 =
         , title-decls          =
       }
     \EditInstance { headformat } { chapter }
       {
-        , number-title-sep = 12pt
+        , separator-b = \par \nobreak \vspace { 12pt }
       }
     \DeclareDocumentCommand \chapter { s = { shorttitle } o m }
       {
@@ -999,10 +1004,7 @@
         , before-vspace = 12pt plus 2pt minus 1pt
         , after-vspace  = 10.5pt plus 4pt minus 2pt
         , heading-decls = \normalfont \normalsize \centering
-      }
-    \EditInstance { headformat } { section }
-      {
-        , title-format = \MakeUppercase {#1}
+        , title-format  = \MakeUppercase {#1}
       }
     \EditInstance { heading } { subsection }
       {
@@ -1016,7 +1018,6 @@
         , parent-name         = subsection
         , level               = 3
         , before-vspace       = 6pt plus 2pt minus 1pt
-        , after-vspace        = 1em
         , heading-decls       = \normalfont \normalsize \scshape
         , mark-cmd            = \subsubsectionmark {#1}
         , headformat-instance = subsubsection
@@ -1028,13 +1029,11 @@
     \EditInstance { heading } { paragraph }
       {
         , before-vspace = 6pt plus 2pt minus 1pt
-        , after-vspace  = 1em
         , heading-decls = \normalfont \normalsize \itshape
       }
     \EditInstance { heading } { subparagraph }
       {
         , before-vspace = 6pt plus 2pt minus 1pt
-        , after-vspace  = 1em
         , heading-decls = \normalfont \normalsize \itshape
       }
     \EditInstance { headformat } { subparagraph }
@@ -1211,14 +1210,10 @@
         \int_compare:nNnTF { \int_use:N \sblbook@appendices } = { 1 }
           {
             \hook_use:nnw { contentsline / number / before } { 1 } {#1}
-            \chaptername
+            \appendixname
             \int_compare:nNnT { \sblbook@appendix@state } > { 1 }
               {
-                \skip_horizontal:n
-                  {
-                    \InstanceValue
-                      { headformat } { chapter } { prefix-number-sep }
-                  }
+                \InstanceValue { headformat } { chapter } { separator-a }
                 #1
               }
             : \enspace
@@ -1238,11 +1233,8 @@
       { part }
       {
         \hook_use:nnw { contentsline / number / before } { 1 } {#1}
-        \InstanceValue { heading } { part } { prefix }
-        \skip_horizontal:n
-          {
-            \InstanceValue { headformat } { part } { prefix-number-sep }
-          }
+        \InstanceValue { heading } { part } { text }
+        \InstanceValue { headformat } { part } { separator-a }
         #1
         : \enspace
         \hook_use:nnw { contentsline / number / after } { 1 } {#1}
@@ -1566,27 +1558,28 @@
       {
         \addtocontents { toc }
           { \def \protect \chaptername { \appendixname } }
-        \cs_new:Nn \@@_appendix_number_format:n
+        \cs_new:Nn \@@_appendix_number_format:
           {
             \int_compare:nNnT
               { \sblbook@appendix@state } > { 1 }
-              { \theheading }
+              { \thechapter }
           }
-        \cs_new:Nn \@@_appendix_prefix_number_sep:
+        \cs_new:Nn \@@_appendix_separator_a:
           {
-            \int_compare:nNnTF
+            \int_compare:nNnT
               { \sblbook@appendix@state } > { 1 }
-              { 0.5em }
-              { 0em }
+              {
+                \skip_horizontal:n { 0.5em }
+              }
           }
         \EditInstance { heading } { chapter }
           {
-            , number-format = \@@_appendix_number_format:n
-            , prefix        = \appendixname
+            , number-format = \@@_appendix_number_format:
+            , text          = \appendixname
           }
         \EditInstance { headformat } { chapter }
           {
-            , prefix-number-sep = \@@_appendix_prefix_number_sep:
+            , separator-a = \@@_appendix_separator_a:
           }
         \DeclareDocumentCommand \chapter { s = { shorttitle } o m }
           {

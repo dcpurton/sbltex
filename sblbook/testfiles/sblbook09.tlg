@@ -86,7 +86,7 @@ Completed box being shipped out [5]
 ...\glue 12.0
 ...\glue(\lineskip) 0.0
 ...\vbox(518.025+0.0)x325.215, glue set 24.0fil, direction TLT
-....\vbox(494.025+0.0)x325.215, glue set 150.95499fil, direction TLT
+....\vbox(494.025+0.0)x325.215, glue set 162.95499fil, direction TLT
 .....\write-{}
 .....\pdfcolorstack 0 push {0 g 0 G}
 .....\write1{\babel@aux{american}{}}
@@ -128,6 +128,7 @@ Completed box being shipped out [5]
 .....\penalty 10000
 .....\glue 36.135 plus 12.0 minus 6.0
 .....\glue 0.0
+.....\glue -12.0 plus 1.0
 .....\penalty 10000
 .....\glue 0.0 plus 0.1
 .....\penalty 10000
@@ -1583,6 +1584,7 @@ Completed box being shipped out [5]
 ......\glue(\parfillskip) 0.0 plus 1.0fil
 ......\glue(\rightskip) 20.0 plus 1.0fil
 .....\penalty 10000
+.....\write1{\@writefile{toc}{\protect \addvspace {-12pt plus 1pt}}}
 .....\pdfdest name{part.1} xyz
 .....\penalty 10000
 .....\glue -3.60004

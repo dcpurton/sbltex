@@ -14,6 +14,7 @@
 \chapter*{Contents}
 
 \makeatletter
+\UseTaggingSocket{toc/starttoc/before}{toc}%
 \contentsline {chapter}{List of Figures}{xi}{}%
 \contentsline {chapter}{List of Tables}{xiii}{}%
 \contentsline {chapter}{Foreword}{xv}{}%
@@ -51,4 +52,5 @@
 \contentsline {chapter}{Ancient Sources Index}{17}{}%
 \contentsline {chapter}{Modern Authors Index}{19}{}%
 \contentsline {chapter}{Subject Index}{21}{}%
+\UseTaggingSocket{toc/starttoc/after}{toc}%
 \end{document}

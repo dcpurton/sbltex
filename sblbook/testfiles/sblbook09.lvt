@@ -10,6 +10,7 @@
 \showoutput
 \tableofcontents
 
+\addtocontents{toc}{\protect\addvspace{-12pt plus 1pt}}
 \part{This Is an Example of a Part Heading}
 
 \chapter{This Is an Example of a Chapter Heading}
